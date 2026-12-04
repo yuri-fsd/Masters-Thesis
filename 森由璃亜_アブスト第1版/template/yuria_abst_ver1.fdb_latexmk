@@ -1,10 +1,10 @@
 # Fdb version 4
-["dvipdf"] 1796376598.26539 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796376598.74049 0
-  "yuria_abst_ver1.dvi" 1796376598.25156 21732 b1a04895544b099f300bfe4df6a945ac "latex"
+["dvipdf"] 1796404411.61288 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796404411.91409 0
+  "yuria_abst_ver1.dvi" 1796404411.60475 21732 cd74580fa2f7bb53e7a68f12117e7ec8 "latex"
   (generated)
   "yuria_abst_ver1.pdf"
   (rewritten before read)
-["latex"] 1796376597.978 "yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796376598.73996 0
+["latex"] 1796404411.39491 "yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796404411.91374 0
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm" 1463434352 1196 5981e79c37b2cfd27b3612a6783cd4b6 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm" 1463434352 1196 1be730212205a270378fba11a44765dc ""
@@ -34,9 +34,9 @@
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
   "kuisthesis.cls" 1796338326 226 efab6b93c6e85f7190899aa9184acc12 ""
   "kuisthesis.sty" 1796376597.52523 28616 5786de8a085af2b83ba24d12de4ce94b ""
-  "yuria_abst_ver1.aux" 1796376598.25022 2283 cc014478bbda0ae6cfd6e740b5d4626f "latex"
-  "yuria_abst_ver1.tex" 1796375657.63173 12642 b65050d6f11f7361576a1b8f94414f6c ""
-  "yuria_abst_ver1.toc" 1796376598.25148 1312 06db891000e362e801e143c64a018890 "latex"
+  "yuria_abst_ver1.aux" 1796404411.60381 2283 cc014478bbda0ae6cfd6e740b5d4626f "latex"
+  "yuria_abst_ver1.tex" 1796404397.86177 12642 09e27e0cc7fada8dd56fa6aa9c337560 ""
+  "yuria_abst_ver1.toc" 1796404411.60467 1312 06db891000e362e801e143c64a018890 "latex"
   (generated)
   "yuria_abst_ver1.aux"
   "yuria_abst_ver1.dvi"
