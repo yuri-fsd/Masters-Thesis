@@ -417,7 +417,7 @@
 % \@mkboth will have no effect.
 \def\tableofcontents{\newpage\pagestyle{empty}
 	\begin{center}\large\bf\leavevmode\@titleforabst\end{center}
-	\section*{\name@toc\@mkboth{\name@toc}{\name@toc}}
+	\sec@heading*{\name@toc\@mkboth{\name@toc}{\name@toc}}
 	\@starttoc{toc}\newpage\pagestyle{plain}\global\c@page\@ne}
 
 \ifDS@english						% 2.10(1) >>
@@ -492,12 +492,12 @@
 \edef\sec@belowskip{\the\@tempdima}
 \edef\sec@subsecaboveskip{\sec@minus\the\baselineskip}
 
-\ifDS@master							% 2.10 (1)
-\def\section{\clearpage \@startsection				% 2.10 (1)
+\def\sec@heading{\@startsection
 	{section}{1}{\z@}{\sec@aboveskip}{\sec@belowskip}{\fs@sec\bf}}
+\ifDS@master
+\def\section{\clearpage\sec@heading}
 \else
-\def\section{\@startsection
-	{section}{1}{\z@}{\sec@aboveskip}{\sec@belowskip}{\fs@sec\bf}}
+\let\section\sec@heading
 \fi
 \def\subsection{\@startsection
 	{subsection}{2}{\z@}{\sec@subsecaboveskip}{1sp}{\fs@subsec\bf}}

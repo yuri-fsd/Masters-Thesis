@@ -1,11 +1,10 @@
 # Fdb version 4
-["dvipdf"] 1796375697.60595 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796375698.0463 0
-  "yuria_abst_ver1.dvi" 1796375697.59348 21808 cb6a875c1c92513cd745030cfb2a5368 "latex"
+["dvipdf"] 1796376598.26539 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796376598.74049 0
+  "yuria_abst_ver1.dvi" 1796376598.25156 21732 b1a04895544b099f300bfe4df6a945ac "latex"
   (generated)
   "yuria_abst_ver1.pdf"
   (rewritten before read)
-["latex"] 1796375697.33756 "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796375698.04582 0
-  "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" 1796375657.63173 12642 b65050d6f11f7361576a1b8f94414f6c ""
+["latex"] 1796376597.978 "yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796376598.73996 0
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm" 1463434352 1196 5981e79c37b2cfd27b3612a6783cd4b6 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm" 1463434352 1196 1be730212205a270378fba11a44765dc ""
@@ -34,9 +33,10 @@
   "/usr/local/texlive/2025/texmf-var/web2c/euptex/platex.fmt" 1744876307 3336950 847481087814de90eb0e331312c489a4 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
   "kuisthesis.cls" 1796338326 226 efab6b93c6e85f7190899aa9184acc12 ""
-  "kuisthesis.sty" 1796375091.59751 28680 557c64ba5d2a1a70993567e6a15b792d ""
-  "yuria_abst_ver1.aux" 1796375697.59216 2283 ad1337ade570040a8ab3ba93e090253b "latex"
-  "yuria_abst_ver1.toc" 1796375697.5934 1312 06db891000e362e801e143c64a018890 "latex"
+  "kuisthesis.sty" 1796376597.52523 28616 5786de8a085af2b83ba24d12de4ce94b ""
+  "yuria_abst_ver1.aux" 1796376598.25022 2283 cc014478bbda0ae6cfd6e740b5d4626f "latex"
+  "yuria_abst_ver1.tex" 1796375657.63173 12642 b65050d6f11f7361576a1b8f94414f6c ""
+  "yuria_abst_ver1.toc" 1796376598.25148 1312 06db891000e362e801e143c64a018890 "latex"
   (generated)
   "yuria_abst_ver1.aux"
   "yuria_abst_ver1.dvi"
