@@ -1,19 +1,19 @@
 # Fdb version 4
-["bibtex yuria_abst_ver1"] 1796374573.78551 "yuria_abst_ver1.aux" "yuria_abst_ver1.bbl" "yuria_abst_ver1" 1796375093.07631 0
+["bibtex yuria_abst_ver1"] 1796375429.40299 "yuria_abst_ver1.aux" "yuria_abst_ver1.bbl" "yuria_abst_ver1" 1796375430.89267 0
   "./guide.bib" 1796338326 2090 797c5d0a56659364db88f6c978f0e4d0 ""
   "./kuisunsrt.bst" 1796338326 22078 559e26e3999b7dd49f9bdd672c47386a ""
-  "yuria_abst_ver1.aux" 1796375092.19782 7541 9d033782e01ed23656d476826e3a1db5 "latex"
+  "yuria_abst_ver1.aux" 1796375429.90075 7562 d0add05d9c782ce0fb92d165aad05f1b "latex"
   (generated)
   "yuria_abst_ver1.bbl"
   "yuria_abst_ver1.blg"
   (rewritten before read)
-["dvipdf"] 1796375092.56455 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796375093.07704 0
-  "yuria_abst_ver1.dvi" 1796375092.20089 78292 286ddded1f2003eeef0c91b2428d33c2 "latex"
+["dvipdf"] 1796375430.31415 "yuria_abst_ver1.dvi" "yuria_abst_ver1.pdf" "yuria_abst_ver1" 1796375430.89339 0
+  "yuria_abst_ver1.dvi" 1796375429.90305 82472 9aaa0886026bd84ea0604e2bd544fd32 "latex"
   (generated)
   "yuria_abst_ver1.pdf"
   (rewritten before read)
-["latex"] 1796375091.79285 "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796375093.07644 0
-  "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" 1796375091.59741 47643 ec22f51dc0c10c1e5671762e3c386081 ""
+["latex"] 1796375429.5415 "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" "yuria_abst_ver1.dvi" "yuria_abst_ver1" 1796375430.89277 0
+  "/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex" 1796375428.46086 50951 db55706b57a8bfde693df44eca1450f2 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm" 1463434352 1196 5981e79c37b2cfd27b3612a6783cd4b6 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth8.tfm" 1463434352 1196 f76ab7ae43ed1dfe29b9e6ec2933fdb4 ""
@@ -54,9 +54,9 @@
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
   "kuisthesis.cls" 1796338326 226 efab6b93c6e85f7190899aa9184acc12 ""
   "kuisthesis.sty" 1796375091.59751 28680 557c64ba5d2a1a70993567e6a15b792d ""
-  "yuria_abst_ver1.aux" 1796375092.19782 7541 9d033782e01ed23656d476826e3a1db5 "latex"
-  "yuria_abst_ver1.bbl" 1796374573.92993 1398 3ea394a593b04f8f93f68b748d5b682c "bibtex yuria_abst_ver1"
-  "yuria_abst_ver1.toc" 1796375092.20077 2871 183b6bd262b6019218608091b5496fa1 "latex"
+  "yuria_abst_ver1.aux" 1796375429.90075 7562 d0add05d9c782ce0fb92d165aad05f1b "latex"
+  "yuria_abst_ver1.bbl" 1796375429.53934 1398 3ea394a593b04f8f93f68b748d5b682c "bibtex yuria_abst_ver1"
+  "yuria_abst_ver1.toc" 1796375429.90296 2892 9ee2e770795b1ca4b3e78358491e434e "latex"
   (generated)
   "yuria_abst_ver1.aux"
   "yuria_abst_ver1.dvi"
