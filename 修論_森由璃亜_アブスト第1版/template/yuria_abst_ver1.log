@@ -1,10 +1,10 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  4 DEC 2026 17:23
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  4 DEC 2026 17:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**/Users/amazo/Documents/論文内容　vscode/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex
-(/Users/amazo/Documents/論文内容　vscode/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex
+**/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex
+(/Users/amazo/Documents/修論LaTeX/修論_森由璃亜_アブスト第1版/template/yuria_abst_ver1.tex
 pLaTeX2e <2023-02-14>+1, based on
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -139,19 +139,19 @@ LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <14.4> not available
 
 [4]
 LaTeX Font Info:    Kanji font shape `JY1/mc/m/sc' undefined
-(Font)              No change on input line 233.
+(Font)              No change on input line 259.
 
 
 [5
 
 ]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 275.
+(Font)              <5> on input line 301.
 
 
 [6]
 LaTeX Font Info:    Kanji font shape `JY1/mc/m/sc' undefined
-(Font)              No change on input line 314.
+(Font)              No change on input line 340.
 
 
 [7]
@@ -166,24 +166,24 @@ LaTeX Font Info:    Kanji font shape `JY1/mc/m/sc' undefined
 
 ]
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 5.
+(Font)              No change on input line 4.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 8.
+(Font)              No change on input line 7.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 20.
+(Font)              No change on input line 16.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 28.
+(Font)              No change on input line 22.
 )
 
 [11
 
 ]
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 385.
+(Font)              No change on input line 411.
 LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10.95> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 428.
+(Font)              Font shape `JT1/gt/m/n' tried instead on input line 454.
 LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10.95> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 428.
+(Font)              Font shape `JY1/gt/m/n' tried instead on input line 454.
 
 
 [2001
@@ -216,11 +216,11 @@ L3 programming layer <2025-01-18>
  ) 
 Here is how much of TeX's memory you used:
  1223 strings out of 473836
- 20297 string characters out of 5731189
+ 20269 string characters out of 5731189
  415783 words of memory out of 5000000
  24510 multiletter control sequences out of 15000+600000
  575095 words of font info for 100 fonts, out of 8000000 for 9000
  929 hyphenation exceptions out of 8191
- 57i,10n,65p,924b,301s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,10n,65p,914b,301s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on yuria_abst_ver1.dvi (28 pages, 77796 bytes).
+Output written on yuria_abst_ver1.dvi (28 pages, 78292 bytes).

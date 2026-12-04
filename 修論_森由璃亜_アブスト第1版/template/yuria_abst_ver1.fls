@@ -1,10 +1,10 @@
-PWD /Users/amazo/Documents/è«–æ–‡å†…å®¹ã€€vscode/ä¿®è«–_æ£®ç”±ç’ƒäºœ_ã‚¢ãƒ•ã‚™ã‚¹ãƒˆç¬¬1ç‰ˆ/template
+PWD /Users/amazo/Documents/ä¿®è«–LaTeX/ä¿®è«–_æ£®ç”±ç’ƒäºœ_ã‚¢ãƒ•ã‚™ã‚¹ãƒˆç¬¬1ç‰ˆ/template
 INPUT /usr/local/texlive/2025/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf-var/web2c/euptex/platex.fmt
-INPUT /Users/amazo/Documents/ÏÀÊ¸ÆâÍÆ¡¡vscode/½¤ÏÀ_¿¹Í³Íþ°¡_¥¢¥Ö¥¹¥ÈÂè1ÈÇ/template/yuria_abst_ver1.tex
+INPUT /Users/amazo/Documents/½¤ÏÀLaTeX/½¤ÏÀ_¿¹Í³Íþ°¡_¥¢¥Ö¥¹¥ÈÂè1ÈÇ/template/yuria_abst_ver1.tex
 OUTPUT yuria_abst_ver1.log
 INPUT ./kuisthesis.cls
 INPUT kuisthesis.cls
