@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  4 DEC 2026 18:10
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  4 DEC 2026 18:14
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -114,35 +114,18 @@ LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <14.4> not available
 [1002]
 
 [1003]
-Overfull \hbox (5.0842pt too wide) in paragraph at lines 164--172
- []\OT1/cmr/m/n/12 Compared with con-ver-sion to a gender-neutral voice, con-ver-sion to an opposite-
- []
-
-
-Overfull \hbox (1.15332pt too wide) in paragraph at lines 164--172
- \OT1/cmr/m/n/12 voices ($\OML/cmm/m/it/12 p \OT1/cmr/m/n/12 = \OMS/cmsy/m/n/12 ^^B$\OT1/cmr/m/n/12 ). Opposite-gender voice con-ver-sion also in-creased self-disclosure
- []
-
-
-Overfull \hbox (1.52322pt too wide) in paragraph at lines 164--172
- \OT1/cmr/m/n/12 to opposite-gender con-ver-sa-tion part-ners ($\OML/cmm/m/it/12 p \OT1/cmr/m/n/12 = \OMS/cmsy/m/n/12 ^^B$\OT1/cmr/m/n/12 ) and de-creased self-disclosure
- []
-
-
 
 [1004]
 
-[1005] (./yuria_abst_ver1.toc
-
-[1006
-
-])
+[1005] (./yuria_abst_ver1.toc)
 \tf@toc=\write3
 \openout3 = `yuria_abst_ver1.toc'.
 
 
 
-[1007]
+[1006
+
+]
 
 [1
 
@@ -152,79 +135,25 @@ Overfull \hbox (1.52322pt too wide) in paragraph at lines 164--172
 
 ]
 
-[3]
+[3
 
-[4]
-LaTeX Font Info:    Kanji font shape `JY1/mc/m/sc' undefined
-(Font)              No change on input line 321.
+]
 
+[4
+
+]
 
 [5
 
 ]
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 363.
 
-
-[6]
-LaTeX Font Info:    Kanji font shape `JY1/mc/m/sc' undefined
-(Font)              No change on input line 402.
-
-
-[7]
-
-[8]
-
-[9
-
-] (./yuria_abst_ver1.bbl
-
-[10
-
-]
-LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 4.
-LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 7.
-LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 16.
-LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 22.
-)
-
-[11
-
-]
-LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 473.
-LaTeX Font Info:    Font shape `JT1/mc/bx/n' in size <10.95> not available
-(Font)              Font shape `JT1/gt/m/n' tried instead on input line 516.
-LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <10.95> not available
-(Font)              Font shape `JY1/gt/m/n' tried instead on input line 516.
-
-
-[2001
-
+[6
 
 ]
 
-[2002]
+[7
 
-[2003]
-
-[2004]
-
-[2005]
-
-[2006]
-
-[2007]
-
-[2008]
-
-[2009]
-
-[2010] (./yuria_abst_ver1.aux)
+] (./yuria_abst_ver1.aux)
  ***********
 pLaTeX2e <2023-02-14>+1, based on
 LaTeX2e <2024-11-01> patch level 2
@@ -232,12 +161,12 @@ L3 programming layer <2025-01-18>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 1223 strings out of 473836
- 20269 string characters out of 5731189
- 415783 words of memory out of 5000000
- 24510 multiletter control sequences out of 15000+600000
- 575095 words of font info for 100 fonts, out of 8000000 for 9000
+ 1109 strings out of 473836
+ 18415 string characters out of 5731189
+ 411168 words of memory out of 5000000
+ 24409 multiletter control sequences out of 15000+600000
+ 570961 words of font info for 83 fonts, out of 8000000 for 9000
  929 hyphenation exceptions out of 8191
- 57i,10n,65p,914b,301s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,6n,65p,914b,271s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on yuria_abst_ver1.dvi (29 pages, 82472 bytes).
+Output written on yuria_abst_ver1.dvi (14 pages, 21808 bytes).
