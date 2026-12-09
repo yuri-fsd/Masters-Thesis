@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  9 DEC 2026 13:22
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  9 DEC 2026 13:54
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -133,9 +133,7 @@ LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <14.4> not available
 
 ]
 
-[4
-
-]
+[4]
 
 [5
 
@@ -151,6 +149,29 @@ LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <14.4> not available
 
 [8
 
+] (./yuria_abst_ver2.bbl
+
+[9
+
+]
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 5.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 11.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 18.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 25.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 29.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 40.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 45.
+)
+
+[10
+
 ] (./yuria_abst_ver2.aux)
  ***********
 pLaTeX2e <2023-02-14>+1, based on
@@ -159,12 +180,12 @@ L3 programming layer <2025-01-18>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 1110 strings out of 473836
- 18406 string characters out of 5731189
+ 1132 strings out of 473836
+ 18823 string characters out of 5731189
  411171 words of memory out of 5000000
- 24410 multiletter control sequences out of 15000+600000
- 570961 words of font info for 83 fonts, out of 8000000 for 9000
+ 24428 multiletter control sequences out of 15000+600000
+ 571308 words of font info for 84 fonts, out of 8000000 for 9000
  929 hyphenation exceptions out of 8191
- 57i,6n,65p,907b,271s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,7n,65p,992b,271s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on yuria_abst_ver2.dvi (14 pages, 27124 bytes).
+Output written on yuria_abst_ver2.dvi (16 pages, 34976 bytes).

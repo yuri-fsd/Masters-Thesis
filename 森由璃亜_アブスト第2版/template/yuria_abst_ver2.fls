@@ -69,4 +69,8 @@ INPUT ./yuria_abst_ver2.toc
 INPUT ./yuria_abst_ver2.toc
 INPUT yuria_abst_ver2.toc
 OUTPUT yuria_abst_ver2.toc
+INPUT ./yuria_abst_ver2.bbl
+INPUT ./yuria_abst_ver2.bbl
+INPUT yuria_abst_ver2.bbl
+INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmti12.tfm
 INPUT yuria_abst_ver2.aux

@@ -1,11 +1,19 @@
 # Fdb version 4
-["dvipdf"] 1796790148.75425 "yuria_abst_ver2.dvi" "yuria_abst_ver2.pdf" "yuria_abst_ver2" 1796790149.35976 0
-  "yuria_abst_ver2.dvi" 1796790148.72885 27124 e6f43d6e1a3e6330844c5de5f120e507 "latex"
+["bibtex yuria_abst_ver2"] 1796791771.84878 "yuria_abst_ver2.aux" "yuria_abst_ver2.bbl" "yuria_abst_ver2" 1796792058.54559 0
+  "./guide.bib" 1796790555.22053 2822 2021c3d9c976eb288e00449b58a28b32 ""
+  "./kuisunsrt.bst" 1796781256.69811 22078 559e26e3999b7dd49f9bdd672c47386a ""
+  "yuria_abst_ver2.aux" 1796792057.73535 2977 75c8b4eb37e62a6aeca5241c9c930f37 "latex"
+  (generated)
+  "yuria_abst_ver2.bbl"
+  "yuria_abst_ver2.blg"
+  (rewritten before read)
+["dvipdf"] 1796792058.04868 "yuria_abst_ver2.dvi" "yuria_abst_ver2.pdf" "yuria_abst_ver2" 1796792058.54621 0
+  "yuria_abst_ver2.dvi" 1796792057.73659 34976 f316c70fed25ff8eeff02776be5cadbd "latex"
   (generated)
   "yuria_abst_ver2.pdf"
   (rewritten before read)
-["latex"] 1796790148.38965 "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" "yuria_abst_ver2.dvi" "yuria_abst_ver2" 1796790149.35926 0
-  "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" 1796790148.27202 16639 dc48a46a458e65d8cbf25618069f6625 ""
+["latex"] 1796792057.44018 "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" "yuria_abst_ver2.dvi" "yuria_abst_ver2" 1796792058.54569 0
+  "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" 1796792057.31555 20413 aa6c8545911ff7b09b363c0b323909c4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm" 1463434352 1196 5981e79c37b2cfd27b3612a6783cd4b6 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm" 1463434352 1196 1be730212205a270378fba11a44765dc ""
@@ -22,6 +30,7 @@
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1136768653 1124 6c73e740cf17375f03eec0ee63599741 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1136768653 1116 933a60c408fc0a863a92debe84b2d294 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1136768653 1120 8b7d695260f3cff42e636090a8002094 ""
+  "/usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmti12.tfm" 1136768653 1484 ed72f8f5cf654cda15ecc8e32bfcbee5 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/float/float.sty" 1137110151 6749 16d2656a1984957e674b149555f1ea1d ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg" 1465944070 1224 978390e9c2234eab29404bc21b268d1e ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/graphics-def/dvipdfmx.def" 1663965824 12296 04d6453afafd99986deba3629756d9ec ""
@@ -35,9 +44,10 @@
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
   "kuisthesis.cls" 1796781256.69746 226 efab6b93c6e85f7190899aa9184acc12 ""
   "kuisthesis.sty" 1796781256.69768 28616 5786de8a085af2b83ba24d12de4ce94b ""
-  "yuria_abst_ver2.aux" 1796790148.72657 2283 1b351b6b53d0cd34da3fe86072a0ab07 "latex"
-  "yuria_abst_ver2.tex" 1796790148.27202 16639 dc48a46a458e65d8cbf25618069f6625 ""
-  "yuria_abst_ver2.toc" 1796790148.72866 1312 d7a6830ba80f217064fae5132a903f93 "latex"
+  "yuria_abst_ver2.aux" 1796792057.73535 2977 75c8b4eb37e62a6aeca5241c9c930f37 "latex"
+  "yuria_abst_ver2.bbl" 1796791771.98432 2166 660936a8c2dbdb3c091427329383031a "bibtex yuria_abst_ver2"
+  "yuria_abst_ver2.tex" 1796792057.31555 20413 aa6c8545911ff7b09b363c0b323909c4 ""
+  "yuria_abst_ver2.toc" 1796792057.73653 1384 ffbb5118104402c599002732976bf3c8 "latex"
   (generated)
   "yuria_abst_ver2.aux"
   "yuria_abst_ver2.dvi"
