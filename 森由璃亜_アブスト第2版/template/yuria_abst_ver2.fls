@@ -59,8 +59,6 @@ INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/tgoth10.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
-INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm
-INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
 OUTPUT yuria_abst_ver2.dvi
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/tgoth10.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm
@@ -69,6 +67,13 @@ INPUT ./yuria_abst_ver2.toc
 INPUT ./yuria_abst_ver2.toc
 INPUT yuria_abst_ver2.toc
 OUTPUT yuria_abst_ver2.toc
+INPUT ./yee2007_faces.png
+INPUT ./yee2007_faces.png
+INPUT ./yee2007_faces.png
+INPUT extractbb -B cropbox -O yee2007_faces.png
+INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/tmin10.tfm
+INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm
+INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT ./yuria_abst_ver2.bbl
 INPUT ./yuria_abst_ver2.bbl
 INPUT yuria_abst_ver2.bbl
