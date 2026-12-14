@@ -1,19 +1,19 @@
 # Fdb version 4
-["bibtex yuria_abst_ver2"] 1796969020.42887 "yuria_abst_ver2.aux" "yuria_abst_ver2.bbl" "yuria_abst_ver2" 1797078510.35208 0
+["bibtex yuria_abst_ver2"] 1797247182.82907 "yuria_abst_ver2.aux" "yuria_abst_ver2.bbl" "yuria_abst_ver2" 1797247192.55523 0
   "./guide.bib" 1796866466.24962 3048 766a36f648fe7008d93d482b8abd7327 ""
   "./kuisunsrt.bst" 1796338326 22078 559e26e3999b7dd49f9bdd672c47386a ""
-  "yuria_abst_ver2.aux" 1797078509.78141 3255 512f5babcead4697eb854ed943918c58 "latex"
+  "yuria_abst_ver2.aux" 1797247191.91993 3255 512f5babcead4697eb854ed943918c58 "latex"
   (generated)
   "yuria_abst_ver2.bbl"
   "yuria_abst_ver2.blg"
   (rewritten before read)
-["dvipdf"] 1797078510.01663 "yuria_abst_ver2.dvi" "yuria_abst_ver2.pdf" "yuria_abst_ver2" 1797078510.35247 0
-  "yuria_abst_ver2.dvi" 1797078509.78238 46588 3fdd60bf54e8c04e548d5499a606a1c5 "latex"
+["dvipdf"] 1797247192.17493 "yuria_abst_ver2.dvi" "yuria_abst_ver2.pdf" "yuria_abst_ver2" 1797247192.55576 0
+  "yuria_abst_ver2.dvi" 1797247191.92123 46312 d18c8ced598d5cde4caab7033fcb95bc "latex"
   (generated)
   "yuria_abst_ver2.pdf"
   (rewritten before read)
-["latex"] 1797078509.38198 "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" "yuria_abst_ver2.dvi" "yuria_abst_ver2" 1797078510.35215 0
-  "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" 1797078509.26947 28801 e7646b1bbb8a801d3eddff0449b2b6d1 ""
+["latex"] 1797247191.46359 "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" "yuria_abst_ver2.dvi" "yuria_abst_ver2" 1797247192.55531 0
+  "/Users/amazo/Documents/修論LaTeX/森由璃亜_アブスト第2版/template/yuria_abst_ver2.tex" 1797247191.36423 28621 113acc1bf85c459607996f46eb7b8f8e ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/goth10.tfm" 1463434352 1196 5981e79c37b2cfd27b3612a6783cd4b6 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm" 1463434352 1196 1be730212205a270378fba11a44765dc ""
@@ -48,10 +48,10 @@
   "kuisthesis.cls" 1796338326 226 efab6b93c6e85f7190899aa9184acc12 ""
   "kuisthesis.sty" 1796376597.52523 28616 5786de8a085af2b83ba24d12de4ce94b ""
   "yee2007_faces.png" 1796793417.97451 186951 b481d9cfb2c078f09eff3cf34ca1658c ""
-  "yuria_abst_ver2.aux" 1797078509.78141 3255 512f5babcead4697eb854ed943918c58 "latex"
-  "yuria_abst_ver2.bbl" 1796969020.58267 2252 78142965b6ad557757191d44346f293e "bibtex yuria_abst_ver2"
-  "yuria_abst_ver2.tex" 1797078509.26947 28801 e7646b1bbb8a801d3eddff0449b2b6d1 ""
-  "yuria_abst_ver2.toc" 1797078509.78232 1449 bc91ad502d6d18ad7b4f99f937c3642a "latex"
+  "yuria_abst_ver2.aux" 1797247191.91993 3255 512f5babcead4697eb854ed943918c58 "latex"
+  "yuria_abst_ver2.bbl" 1797247182.93776 2252 78142965b6ad557757191d44346f293e "bibtex yuria_abst_ver2"
+  "yuria_abst_ver2.tex" 1797247191.36423 28621 113acc1bf85c459607996f46eb7b8f8e ""
+  "yuria_abst_ver2.toc" 1797247191.92105 1449 bc91ad502d6d18ad7b4f99f937c3642a "latex"
   (generated)
   "yuria_abst_ver2.aux"
   "yuria_abst_ver2.dvi"
