@@ -3,3 +3,8 @@ $bibtex = 'pbibtex';
 $dvipdf = 'dvipdfmx %O -o %D %S';
 $makeindex = 'mendex %O -o %D %S';
 $pdf_mode = 3;
+# Keep intermediate files outside the manuscript folder.
+use File::Temp ();
+$out_dir = File::Temp::tempdir('thesis-XXXXXXXX', TMPDIR => 1, CLEANUP => 1);
+$out2_dir = '.';
+@out2_exts = ('pdf');
