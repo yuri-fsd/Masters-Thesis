@@ -76,6 +76,9 @@ INPUT extractbb -B cropbox -O yee2007_faces.png
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/tmin10.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/ptex-fonts/standard/min10.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
+INPUT ./yee2007_faces.png
+INPUT ./yee2007_faces.png
+INPUT ./yee2007_faces.png
 INPUT ./yuria_abst_ver2.bbl
 INPUT ./yuria_abst_ver2.bbl
 INPUT yuria_abst_ver2.bbl
