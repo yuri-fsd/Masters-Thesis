@@ -1,4 +1,4 @@
-This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  17 DEC 2026 13:52
+This is e-upTeX, Version 3.141592653-p4.1.2-u2.00-250202-2.6 (utf8.euc) (TeX Live 2025) (preloaded format=platex 2025.4.17)  17 DEC 2026 14:38
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -133,9 +133,6 @@ LaTeX Font Info:    Font shape `JY1/mc/bx/n' in size <14.4> not available
 [3
 
 ]
-File: yee2007_faces.png Graphic file (type bmp)
-<yee2007_faces.png>
-
 
 [4]
 
@@ -144,9 +141,11 @@ File: yee2007_faces.png Graphic file (type bmp)
 <yee2007_faces.png>
 
 
-[6
+[6]
 
-]
+LaTeX Warning: Citation `lindvall2020' on page 7 undefined on input line 294.
+
+
 
 [7]
 
@@ -156,15 +155,19 @@ File: yee2007_faces.png Graphic file (type bmp)
 
 ]
 
-[10]
+[10
+
+]
 
 [11]
 
-[12
+[12]
+
+[13
 
 ] (./yuria_abst_ver2.bbl
 
-[13
+[14
 
 ]
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
@@ -172,35 +175,48 @@ LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
 (Font)              No change on input line 7.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 10.
+(Font)              No change on input line 13.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 17.
+(Font)              No change on input line 16.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 20.
+(Font)              No change on input line 19.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 26.
+(Font)              No change on input line 22.
 LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
-(Font)              No change on input line 29.
+(Font)              No change on input line 25.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 28.
 
 
-[14
+[15
 
-])
+]
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 35.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 38.
+LaTeX Font Info:    Kanji font shape `JY1/gt/m/it' undefined
+(Font)              No change on input line 41.
+)
 
-[15] (./yuria_abst_ver2.aux)
+[16] (./yuria_abst_ver2.aux)
  ***********
 pLaTeX2e <2023-02-14>+1, based on
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
  ) 
 Here is how much of TeX's memory you used:
- 1227 strings out of 473836
- 20172 string characters out of 5731189
+ 1230 strings out of 473836
+ 20199 string characters out of 5731189
  416295 words of memory out of 5000000
- 24514 multiletter control sequences out of 15000+600000
+ 24517 multiletter control sequences out of 15000+600000
  571625 words of font info for 86 fonts, out of 8000000 for 9000
  929 hyphenation exceptions out of 8191
  57i,6n,65p,971b,297s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on yuria_abst_ver2.dvi (22 pages, 56532 bytes).
+Output written on yuria_abst_ver2.dvi (23 pages, 67564 bytes).
