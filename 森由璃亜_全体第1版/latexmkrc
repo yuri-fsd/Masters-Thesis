@@ -1,3 +1,5 @@
+$ENV{'TEXINPUTS'} = '../../研究論文用写真:' . ($ENV{'TEXINPUTS'} // '');
+$ENV{'TEXPICTS'} = '../../研究論文用写真:' . ($ENV{'TEXPICTS'} // '');
 $latex = 'platex';
 $bibtex = 'pbibtex';
 $dvipdf = 'dvipdfmx %O -o %D %S';
