@@ -1,5 +1,8 @@
-$ENV{'TEXINPUTS'} = '../../研究論文用写真:' . ($ENV{'TEXINPUTS'} // '');
-$ENV{'TEXPICTS'} = '../../研究論文用写真:' . ($ENV{'TEXPICTS'} // '');
+use utf8;
+my $photo_path = '../../研究論文用写真:';
+utf8::encode($photo_path);
+$ENV{'TEXINPUTS'} = $photo_path . ($ENV{'TEXINPUTS'} // '');
+$ENV{'TEXPICTS'} = $photo_path . ($ENV{'TEXPICTS'} // '');
 $latex = 'platex';
 $bibtex = 'pbibtex';
 $dvipdf = 'dvipdfmx %O -o %D %S';
